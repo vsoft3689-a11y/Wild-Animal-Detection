@@ -1,0 +1,51 @@
+Software Requirements Specification (SRS)
+
+
+1. Introduction
+The purpose of this project is to develop a real-time Wild Animal Detection and Alert System using Artificial Intelligence (YOLOv8) and Computer Vision (OpenCV).
+The system identifies wild animals such as tiger, lion, bear, leopard, wolf, etc., through a live camera feed and sends email alerts with image evidence to the administrator.
+
+
+2. Scope
+This system helps monitor forest borders, farms, and restricted zones to prevent human-animal conflict by providing real-time detection, red banner alerts, and email notifications.
+
+
+3. Functional Requirements
+FR1: Capture video from live camera.
+FR2: Detect animals using YOLOv8 model.
+FR3: Display bounding boxes and confidence levels.
+FR4: Trigger red banner alert when wild animals detected.
+FR5: Save detected image snapshot.
+FR6: Send email alert with attached image.
+FR7: Secure configuration using .env file.
+
+
+4. Non-Functional Requirements
+NFR1: Performance – at least 10 FPS on standard hardware.
+NFR2: Reliability – handle camera disconnects gracefully.
+NFR3: Security – all credentials stored securely in .env file.
+NFR4: Scalability – extendable for IoT or web dashboard integration.
+
+
+5. System Architecture
+Camera Feed → OpenCV Frame Capture → YOLOv8 Detection → (Alert Banner + Email Notification + Snapshot Save)
+
+
+6. Technologies Used
+- Python 3.10+
+- YOLOv8 (Ultralytics)
+- OpenCV
+- Flask (optional for web dashboard)
+- SMTP (for email alert)
+- dotenv (for secure credential management)
+
+
+7. Future Enhancements
+- Integrate Flask-based live dashboard.
+- Add sound or buzzer alert system.
+- Implement SMS or WhatsApp notifications.
+- Deploy on Raspberry Pi for real-world use.
+
+
+8. Author
+Developed by:Wes Technology
